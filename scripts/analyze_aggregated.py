@@ -34,6 +34,12 @@ def counts_by_y(matrix, platform="Total"):
     return [sum(matrix[f"X{x}Y{y}"][platform] for x in range(1, 5)) for y in range(1, 5)]
 
 
+def counts_by_y_habr_article_grouping(matrix):
+    """Article protocol: group sparse Habr Y categories as Y1+Y2, Y3, Y4."""
+    habr_y = counts_by_y(matrix, "Habr")
+    return [habr_y[0] + habr_y[1], habr_y[2], habr_y[3]]
+
+
 def simpson(vals):
     total = sum(vals)
     if total == 0:
@@ -61,9 +67,14 @@ def print_test(label, table):
 def main():
     yandex = read_matrix("yandex")
     sber = read_matrix("sberbank")
-    for platform in ["Total", "Telegram", "Habr"]:
+    for platform in ["Total", "Telegram"]:
         print_test(f"X axis, {platform}", [counts_by_x(yandex, platform), counts_by_x(sber, platform)])
         print_test(f"Y axis, {platform}", [counts_by_y(yandex, platform), counts_by_y(sber, platform)])
+    print_test("X axis, Habr", [counts_by_x(yandex, "Habr"), counts_by_x(sber, "Habr")])
+    print_test(
+        "Y axis, Habr (article grouping: Y1+Y2 / Y3 / Y4)",
+        [counts_by_y_habr_article_grouping(yandex), counts_by_y_habr_article_grouping(sber)],
+    )
     for name, matrix in [("Yandex", yandex), ("Sberbank", sber)]:
         for platform in ["Total", "Telegram", "Habr"]:
             vals = [matrix[c][platform] for c in CODES]

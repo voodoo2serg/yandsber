@@ -3,7 +3,7 @@ Y axis, Total: V=0.171, p=0.004308, chi2=13.16, table=[[42, 61, 66, 98], [42, 20
 X axis, Telegram: V=0.462, p=8.624e-12, chi2=54.54, table=[[27, 95, 25, 20], [3, 20, 27, 38]]
 Y axis, Telegram: V=0.474, p=2.148e-12, chi2=57.36, table=[[42, 55, 7, 63], [9, 1, 15, 63]]
 X axis, Habr: V=0.199, p=0.05325, chi2=7.67, table=[[3, 48, 38, 11], [6, 59, 21, 7]]
-Y axis, Habr: V=0.635, p=8.881e-17, chi2=77.85, table=[[0, 6, 59, 35], [33, 19, 41, 0]]
+Y axis, Habr (article grouping: Y1+Y2 / Y3 / Y4): V=0.622, p<0.001, chi2=74.59, table=[[6, 59, 35], [52, 41, 0]]
 Simpson Yandex Total: 0.885
 Simpson Yandex Telegram: 0.873
 Simpson Yandex Habr: 0.771
