@@ -1,0 +1,130 @@
+[
+  {
+    "cell_code": "X1Y1",
+    "x_code": "X1",
+    "x_label": "Инструкция",
+    "y_code": "Y1",
+    "y_label": "Индивидуальный",
+    "cell_label": "Навык / инструкция"
+  },
+  {
+    "cell_code": "X1Y2",
+    "x_code": "X1",
+    "x_label": "Инструкция",
+    "y_code": "Y2",
+    "y_label": "Групповой",
+    "cell_label": "Групповой регламент"
+  },
+  {
+    "cell_code": "X1Y3",
+    "x_code": "X1",
+    "x_label": "Инструкция",
+    "y_code": "Y3",
+    "y_label": "Организационный",
+    "cell_label": "Организационный стандарт"
+  },
+  {
+    "cell_code": "X1Y4",
+    "x_code": "X1",
+    "x_label": "Инструкция",
+    "y_code": "Y4",
+    "y_label": "Экосистемный",
+    "cell_label": "Открытая документация"
+  },
+  {
+    "cell_code": "X2Y1",
+    "x_code": "X2",
+    "x_label": "Проект",
+    "y_code": "Y1",
+    "y_label": "Индивидуальный",
+    "cell_label": "Личный пет-проект"
+  },
+  {
+    "cell_code": "X2Y2",
+    "x_code": "X2",
+    "x_label": "Проект",
+    "y_code": "Y2",
+    "y_label": "Групповой",
+    "cell_label": "Командный проект"
+  },
+  {
+    "cell_code": "X2Y3",
+    "x_code": "X2",
+    "x_label": "Проект",
+    "y_code": "Y3",
+    "y_label": "Организационный",
+    "cell_label": "Внутренняя программа"
+  },
+  {
+    "cell_code": "X2Y4",
+    "x_code": "X2",
+    "x_label": "Проект",
+    "y_code": "Y4",
+    "y_label": "Экосистемный",
+    "cell_label": "Открытый проект / проект с открытым исходным кодом"
+  },
+  {
+    "cell_code": "X3Y1",
+    "x_code": "X3",
+    "x_label": "Процесс",
+    "y_code": "Y1",
+    "y_label": "Индивидуальный",
+    "cell_label": "Индивидуальная практика"
+  },
+  {
+    "cell_code": "X3Y2",
+    "x_code": "X3",
+    "x_label": "Процесс",
+    "y_code": "Y2",
+    "y_label": "Групповой",
+    "cell_label": "Рабочий процесс группы"
+  },
+  {
+    "cell_code": "X3Y3",
+    "x_code": "X3",
+    "x_label": "Процесс",
+    "y_code": "Y3",
+    "y_label": "Организационный",
+    "cell_label": "Организационный процесс"
+  },
+  {
+    "cell_code": "X3Y4",
+    "x_code": "X3",
+    "x_label": "Процесс",
+    "y_code": "Y4",
+    "y_label": "Экосистемный",
+    "cell_label": "Отраслевой стандарт"
+  },
+  {
+    "cell_code": "X4Y1",
+    "x_code": "X4",
+    "x_label": "Культура",
+    "y_code": "Y1",
+    "y_label": "Индивидуальный",
+    "cell_label": "Личная позиция"
+  },
+  {
+    "cell_code": "X4Y2",
+    "x_code": "X4",
+    "x_label": "Культура",
+    "y_code": "Y2",
+    "y_label": "Групповой",
+    "cell_label": "Групповые ценности"
+  },
+  {
+    "cell_code": "X4Y3",
+    "x_code": "X4",
+    "x_label": "Культура",
+    "y_code": "Y3",
+    "y_label": "Организационный",
+    "cell_label": "Корпоративная культура"
+  },
+  {
+    "cell_code": "X4Y4",
+    "x_code": "X4",
+    "x_label": "Культура",
+    "y_code": "Y4",
+    "y_label": "Экосистемный",
+    "cell_label": "Технокультура / миссия"
+  }
+]
